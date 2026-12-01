@@ -20,10 +20,21 @@ function App() {
       position: "FullStack",
     },
   ]);
+
+  const [saveIds, setSaveIds] = useState([]);
+
+  function handleToggleSave(id) {
+    if (saveIds.includes(id)) {
+      setSaveIds(saveIds.filter((saveId) => saveId !== id));
+    } else {
+      setSaveIds([...saveIds, id]);
+    }
+  }
+
   return (
     <>
       <h1>채용 공고</h1>
-      <JobList jobs={jobs} />
+      <JobList jobs={jobs} saveIds={saveIds} onToggleSave={handleToggleSave} />
     </>
   );
 }

@@ -1,12 +1,16 @@
 import JobCard from "./JobCard";
 
-function JobList({ jobs }) {
+function JobList({ jobs, saveIds, onToggleSave }) {
   return (
     <div>
       <ul>
         {jobs.map((job) => (
           <li key={job.id}>
-            <JobCard job={job} />
+            <JobCard
+              job={job}
+              isSaved={saveIds.includes(job.id)}
+              onToggleSave={onToggleSave}
+            />
           </li>
         ))}
       </ul>
