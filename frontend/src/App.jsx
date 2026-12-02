@@ -30,11 +30,18 @@ function App() {
       setSaveIds([...saveIds, id]);
     }
   }
+  const savedJobs = jobs.filter((job) => saveIds.includes(job.id));
 
   return (
     <>
       <h1>채용 공고</h1>
       <JobList jobs={jobs} saveIds={saveIds} onToggleSave={handleToggleSave} />
+      <h2>보관함 ({savedJobs.length})</h2>
+      <JobList
+        jobs={savedJobs}
+        saveIds={saveIds}
+        onToggleSave={handleToggleSave}
+      />
     </>
   );
 }
