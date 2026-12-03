@@ -1,9 +1,10 @@
 import { useState } from "react";
 import "./App.css";
 import JobList from "./components/JobList";
+import type { Job } from "./types";
 
 function App() {
-  const [jobs] = useState([
+  const [jobs] = useState<Job[]>([
     {
       id: 1,
       company: "Naver",
@@ -21,9 +22,9 @@ function App() {
     },
   ]);
 
-  const [saveIds, setSaveIds] = useState([]);
+  const [saveIds, setSaveIds] = useState<number[]>([]);
 
-  function handleToggleSave(id) {
+  function handleToggleSave(id: number) {
     if (saveIds.includes(id)) {
       setSaveIds(saveIds.filter((saveId) => saveId !== id));
     } else {

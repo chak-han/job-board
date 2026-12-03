@@ -1,6 +1,13 @@
 import JobCard from "./JobCard";
+import type { Job } from "../types";
 
-function JobList({ jobs, saveIds, onToggleSave }) {
+type JobListProps = {
+  jobs: Job[];
+  saveIds: number[];
+  onToggleSave: (id: number) => void;
+};
+
+function JobList({ jobs, saveIds, onToggleSave }: JobListProps) {
   return (
     <div>
       <ul>
