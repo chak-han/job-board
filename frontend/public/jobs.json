@@ -1,0 +1,2402 @@
+[
+  {
+    "id": 1,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 2,
+    "company": "Saebom",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 3,
+    "company": "Dalbit",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 4,
+    "company": "Moa Pay",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 5,
+    "company": "Gilbeot",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-31"
+  },
+  {
+    "id": 6,
+    "company": "Pixel Farm",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-28"
+  },
+  {
+    "id": 7,
+    "company": "Sori Media",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-17"
+  },
+  {
+    "id": 8,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-19"
+  },
+  {
+    "id": 9,
+    "company": "Jaram",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 10,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 11,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2026-12-29"
+  },
+  {
+    "id": 12,
+    "company": "Haneul Soft",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 13,
+    "company": "Moa Pay",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 14,
+    "company": "Jaram",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": 15,
+    "company": "Hangang Data",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-26"
+  },
+  {
+    "id": 16,
+    "company": "Namu Edu",
+    "position": "BackEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": 17,
+    "company": "Hangang Data",
+    "position": "Data",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": 18,
+    "company": "Daon Labs",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-25"
+  },
+  {
+    "id": 19,
+    "company": "Hangang Data",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-14"
+  },
+  {
+    "id": 20,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 21,
+    "company": "Saebom",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 22,
+    "company": "Namu Edu",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-02-17"
+  },
+  {
+    "id": 23,
+    "company": "Orbit Games",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-08"
+  },
+  {
+    "id": 24,
+    "company": "Teal Commerce",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2026-12-24"
+  },
+  {
+    "id": 25,
+    "company": "Pinecone",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-23"
+  },
+  {
+    "id": 26,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-06"
+  },
+  {
+    "id": 27,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-02-11"
+  },
+  {
+    "id": 28,
+    "company": "Hangang Data",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 29,
+    "company": "Pinecone",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 30,
+    "company": "Bada Logistics",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 31,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 32,
+    "company": "Pinecone",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": 33,
+    "company": "Teal Commerce",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-13"
+  },
+  {
+    "id": 34,
+    "company": "Moa Pay",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 35,
+    "company": "Haneul Soft",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 36,
+    "company": "Saebom",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 37,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-12"
+  },
+  {
+    "id": 38,
+    "company": "Gilbeot",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 39,
+    "company": "Uri Health",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 40,
+    "company": "Moa Pay",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 41,
+    "company": "Namu Edu",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": 42,
+    "company": "Haneul Soft",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": 43,
+    "company": "Sori Media",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 44,
+    "company": "Teal Commerce",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-16"
+  },
+  {
+    "id": 45,
+    "company": "Pixel Farm",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 46,
+    "company": "Gilbeot",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 47,
+    "company": "Jaram",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": 48,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-17"
+  },
+  {
+    "id": 49,
+    "company": "Nuri Tech",
+    "position": "BackEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-11"
+  },
+  {
+    "id": 50,
+    "company": "Uri Health",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 51,
+    "company": "Uri Health",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 52,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 53,
+    "company": "Moa Pay",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-04"
+  },
+  {
+    "id": 54,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": 55,
+    "company": "Bluewave",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-10"
+  },
+  {
+    "id": 56,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-29"
+  },
+  {
+    "id": 57,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-02-12"
+  },
+  {
+    "id": 58,
+    "company": "Daon Labs",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-02-17"
+  },
+  {
+    "id": 59,
+    "company": "Teal Commerce",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-12"
+  },
+  {
+    "id": 60,
+    "company": "Bada Logistics",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": 61,
+    "company": "Moa Pay",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 62,
+    "company": "Pixel Farm",
+    "position": "Data",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 63,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-14"
+  },
+  {
+    "id": 64,
+    "company": "Hangang Data",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 65,
+    "company": "Orbit Games",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-14"
+  },
+  {
+    "id": 66,
+    "company": "Haneul Soft",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-02-15"
+  },
+  {
+    "id": 67,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-07"
+  },
+  {
+    "id": 68,
+    "company": "Hangang Data",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 69,
+    "company": "Jaram",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-02-12"
+  },
+  {
+    "id": 70,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 71,
+    "company": "Iris Mobility",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 72,
+    "company": "Nuri Tech",
+    "position": "Data",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-10"
+  },
+  {
+    "id": 73,
+    "company": "Seum Cloud",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 74,
+    "company": "Bada Logistics",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 75,
+    "company": "Dalbit",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 76,
+    "company": "Saebom",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": 77,
+    "company": "Namu Edu",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 78,
+    "company": "Haneul Soft",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 79,
+    "company": "Pixel Farm",
+    "position": "Data",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 80,
+    "company": "Daon Labs",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-19"
+  },
+  {
+    "id": 81,
+    "company": "Gilbeot",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 82,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-25"
+  },
+  {
+    "id": 83,
+    "company": "Pinecone",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 84,
+    "company": "Dalbit",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-18"
+  },
+  {
+    "id": 85,
+    "company": "Orbit Games",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-30"
+  },
+  {
+    "id": 86,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 87,
+    "company": "Bluewave",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 88,
+    "company": "Haneul Soft",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-02-08"
+  },
+  {
+    "id": 89,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 90,
+    "company": "Hangang Data",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": 91,
+    "company": "Nuri Tech",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-14"
+  },
+  {
+    "id": 92,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-23"
+  },
+  {
+    "id": 93,
+    "company": "Pixel Farm",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 94,
+    "company": "Bluewave",
+    "position": "Data",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-30"
+  },
+  {
+    "id": 95,
+    "company": "Jaram",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 96,
+    "company": "Seum Cloud",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 97,
+    "company": "Bada Logistics",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-25"
+  },
+  {
+    "id": 98,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-27"
+  },
+  {
+    "id": 99,
+    "company": "Orbit Games",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 100,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-10"
+  },
+  {
+    "id": 101,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": 102,
+    "company": "Uri Health",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 103,
+    "company": "Bada Logistics",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 104,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 105,
+    "company": "Moa Pay",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-23"
+  },
+  {
+    "id": 106,
+    "company": "Bluewave",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-14"
+  },
+  {
+    "id": 107,
+    "company": "Uri Health",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-23"
+  },
+  {
+    "id": 108,
+    "company": "Teal Commerce",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": 109,
+    "company": "Nuri Tech",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-09"
+  },
+  {
+    "id": 110,
+    "company": "Uri Health",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-20"
+  },
+  {
+    "id": 111,
+    "company": "Uri Health",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-02-10"
+  },
+  {
+    "id": 112,
+    "company": "Namu Edu",
+    "position": "Data",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-02-07"
+  },
+  {
+    "id": 113,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-03"
+  },
+  {
+    "id": 114,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 115,
+    "company": "Bada Logistics",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": 116,
+    "company": "Haneul Soft",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 117,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2026-12-24"
+  },
+  {
+    "id": 118,
+    "company": "Moa Pay",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 119,
+    "company": "Haneul Soft",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-12"
+  },
+  {
+    "id": 120,
+    "company": "Uri Health",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-27"
+  },
+  {
+    "id": 121,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": 122,
+    "company": "Teal Commerce",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-23"
+  },
+  {
+    "id": 123,
+    "company": "Dalbit",
+    "position": "Data",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 124,
+    "company": "Teal Commerce",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-02-05"
+  },
+  {
+    "id": 125,
+    "company": "Bluewave",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-25"
+  },
+  {
+    "id": 126,
+    "company": "Pinecone",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-02-11"
+  },
+  {
+    "id": 127,
+    "company": "Bluewave",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": 128,
+    "company": "Haneul Soft",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-28"
+  },
+  {
+    "id": 129,
+    "company": "Daon Labs",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 130,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 131,
+    "company": "Dalbit",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": 132,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": 133,
+    "company": "Daon Labs",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": 134,
+    "company": "Seum Cloud",
+    "position": "BackEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-03"
+  },
+  {
+    "id": 135,
+    "company": "Nuri Tech",
+    "position": "Data",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-06"
+  },
+  {
+    "id": 136,
+    "company": "Jaram",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 137,
+    "company": "Pinecone",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": 138,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-30"
+  },
+  {
+    "id": 139,
+    "company": "Haneul Soft",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 140,
+    "company": "Seum Cloud",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-18"
+  },
+  {
+    "id": 141,
+    "company": "Namu Edu",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-02-07"
+  },
+  {
+    "id": 142,
+    "company": "Sori Media",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-18"
+  },
+  {
+    "id": 143,
+    "company": "Dalbit",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2026-12-24"
+  },
+  {
+    "id": 144,
+    "company": "Dalbit",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": 145,
+    "company": "Seum Cloud",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 146,
+    "company": "Pixel Farm",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 147,
+    "company": "Hangang Data",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-02-15"
+  },
+  {
+    "id": 148,
+    "company": "Seum Cloud",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-02-06"
+  },
+  {
+    "id": 149,
+    "company": "Sori Media",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-19"
+  },
+  {
+    "id": 150,
+    "company": "Hangang Data",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 151,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 152,
+    "company": "Moa Pay",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-04"
+  },
+  {
+    "id": 153,
+    "company": "Teal Commerce",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 154,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 155,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 156,
+    "company": "Bada Logistics",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 157,
+    "company": "Sori Media",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-13"
+  },
+  {
+    "id": 158,
+    "company": "Hangang Data",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-29"
+  },
+  {
+    "id": 159,
+    "company": "Sori Media",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-28"
+  },
+  {
+    "id": 160,
+    "company": "Gilbeot",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 161,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-29"
+  },
+  {
+    "id": 162,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 163,
+    "company": "Bluewave",
+    "position": "Data",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2026-12-10"
+  },
+  {
+    "id": 164,
+    "company": "Daon Labs",
+    "position": "Data",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 165,
+    "company": "Teal Commerce",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-10"
+  },
+  {
+    "id": 166,
+    "company": "Teal Commerce",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-28"
+  },
+  {
+    "id": 167,
+    "company": "Daon Labs",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": 168,
+    "company": "Orbit Games",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": 169,
+    "company": "Saebom",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 170,
+    "company": "Moa Pay",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 171,
+    "company": "Bada Logistics",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 172,
+    "company": "Pixel Farm",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2026-12-12"
+  },
+  {
+    "id": 173,
+    "company": "Seum Cloud",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 174,
+    "company": "Hangang Data",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-27"
+  },
+  {
+    "id": 175,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 176,
+    "company": "Uri Health",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": 177,
+    "company": "Moa Pay",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 178,
+    "company": "Haneul Soft",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 179,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 180,
+    "company": "Saebom",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-12"
+  },
+  {
+    "id": 181,
+    "company": "Pinecone",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-02-15"
+  },
+  {
+    "id": 182,
+    "company": "Iris Mobility",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 183,
+    "company": "Orbit Games",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-02-06"
+  },
+  {
+    "id": 184,
+    "company": "Uri Health",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 185,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 186,
+    "company": "Moa Pay",
+    "position": "Data",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": 187,
+    "company": "Pixel Farm",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-02-09"
+  },
+  {
+    "id": 188,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 189,
+    "company": "Teal Commerce",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 190,
+    "company": "Sori Media",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 191,
+    "company": "Dalbit",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-25"
+  },
+  {
+    "id": 192,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-14"
+  },
+  {
+    "id": 193,
+    "company": "Hangang Data",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-02-08"
+  },
+  {
+    "id": 194,
+    "company": "Bluewave",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": 195,
+    "company": "Gilbeot",
+    "position": "Data",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-02-06"
+  },
+  {
+    "id": 196,
+    "company": "Uri Health",
+    "position": "FrontEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 197,
+    "company": "Saebom",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-02-05"
+  },
+  {
+    "id": 198,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2026-12-25"
+  },
+  {
+    "id": 199,
+    "company": "Iris Mobility",
+    "position": "Data",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 200,
+    "company": "Haneul Soft",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2026-12-20"
+  },
+  {
+    "id": 201,
+    "company": "Saebom",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": 202,
+    "company": "Dalbit",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 203,
+    "company": "Namu Edu",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-08"
+  },
+  {
+    "id": 204,
+    "company": "Saebom",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-17"
+  },
+  {
+    "id": 205,
+    "company": "Bada Logistics",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 206,
+    "company": "Pixel Farm",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-31"
+  },
+  {
+    "id": 207,
+    "company": "Namu Edu",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 208,
+    "company": "Namu Edu",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-29"
+  },
+  {
+    "id": 209,
+    "company": "Moa Pay",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 210,
+    "company": "Daon Labs",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": 211,
+    "company": "Orbit Games",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 212,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": 213,
+    "company": "Nuri Tech",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-23"
+  },
+  {
+    "id": 214,
+    "company": "Dalbit",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 215,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 216,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-05"
+  },
+  {
+    "id": 217,
+    "company": "Namu Edu",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-04"
+  },
+  {
+    "id": 218,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2026-12-17"
+  },
+  {
+    "id": 219,
+    "company": "Nuri Tech",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 220,
+    "company": "Bluewave",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-11"
+  },
+  {
+    "id": 221,
+    "company": "Jaram",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 222,
+    "company": "Bada Logistics",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2026-12-28"
+  },
+  {
+    "id": 223,
+    "company": "Pinecone",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": 224,
+    "company": "Seum Cloud",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2026-12-23"
+  },
+  {
+    "id": 225,
+    "company": "Moa Pay",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-06"
+  },
+  {
+    "id": 226,
+    "company": "Bluewave",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-02-12"
+  },
+  {
+    "id": 227,
+    "company": "Pinecone",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 228,
+    "company": "Iris Mobility",
+    "position": "Mobile",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": 229,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-04"
+  },
+  {
+    "id": 230,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-11"
+  },
+  {
+    "id": 231,
+    "company": "Iris Mobility",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2026-12-06"
+  },
+  {
+    "id": 232,
+    "company": "Pixel Farm",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-02-06"
+  },
+  {
+    "id": 233,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 234,
+    "company": "Gilbeot",
+    "position": "Data",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2026-12-22"
+  },
+  {
+    "id": 235,
+    "company": "Nuri Tech",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": 236,
+    "company": "Pixel Farm",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-11"
+  },
+  {
+    "id": 237,
+    "company": "Sori Media",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 238,
+    "company": "Namu Edu",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": 239,
+    "company": "Pinecone",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-17"
+  },
+  {
+    "id": 240,
+    "company": "Nuri Tech",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 241,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-24"
+  },
+  {
+    "id": 242,
+    "company": "Bluewave",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 243,
+    "company": "Jaram",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 244,
+    "company": "Nuri Tech",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 245,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": 246,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-22"
+  },
+  {
+    "id": 247,
+    "company": "Daon Labs",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 248,
+    "company": "Nuri Tech",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "신입",
+    "deadline": "2027-01-23"
+  },
+  {
+    "id": 249,
+    "company": "Uri Health",
+    "position": "FullStack",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 250,
+    "company": "Saebom",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-26"
+  },
+  {
+    "id": 251,
+    "company": "Hangang Data",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": 252,
+    "company": "Uri Health",
+    "position": "BackEnd",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 253,
+    "company": "Namu Edu",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-09"
+  },
+  {
+    "id": 254,
+    "company": "Gilbeot",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 255,
+    "company": "Seum Cloud",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-05"
+  },
+  {
+    "id": 256,
+    "company": "Saebom",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-02-13"
+  },
+  {
+    "id": 257,
+    "company": "Gilbeot",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-16"
+  },
+  {
+    "id": 258,
+    "company": "Saebom",
+    "position": "Data",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2026-12-23"
+  },
+  {
+    "id": 259,
+    "company": "Saebom",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 260,
+    "company": "Bluewave",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-04"
+  },
+  {
+    "id": 261,
+    "company": "Pixel Farm",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-01-07"
+  },
+  {
+    "id": 262,
+    "company": "Daon Labs",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 263,
+    "company": "Haneul Soft",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-02-08"
+  },
+  {
+    "id": 264,
+    "company": "Pixel Farm",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 265,
+    "company": "Seum Cloud",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 266,
+    "company": "Bluewave",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-28"
+  },
+  {
+    "id": 267,
+    "company": "Nuri Tech",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 268,
+    "company": "Sori Media",
+    "position": "Data",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2026-12-21"
+  },
+  {
+    "id": 269,
+    "company": "Hangang Data",
+    "position": "Data",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": 270,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "원격",
+    "career": "경력",
+    "deadline": "2027-02-01"
+  },
+  {
+    "id": 271,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 272,
+    "company": "Namu Edu",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-03"
+  },
+  {
+    "id": 273,
+    "company": "Dalbit",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-27"
+  },
+  {
+    "id": 274,
+    "company": "Nuri Tech",
+    "position": "FullStack",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-06"
+  },
+  {
+    "id": 275,
+    "company": "Jaram",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2026-12-16"
+  },
+  {
+    "id": 276,
+    "company": "Haneul Soft",
+    "position": "FrontEnd",
+    "location": "대전",
+    "career": "신입",
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": 277,
+    "company": "Saebom",
+    "position": "Data",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 278,
+    "company": "Namu Edu",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-19"
+  },
+  {
+    "id": 279,
+    "company": "Dalbit",
+    "position": "FrontEnd",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-13"
+  },
+  {
+    "id": 280,
+    "company": "Jaram",
+    "position": "FrontEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": 281,
+    "company": "Saebom",
+    "position": "Mobile",
+    "location": "경기",
+    "career": "신입",
+    "deadline": "2027-01-18"
+  },
+  {
+    "id": 282,
+    "company": "Namu Edu",
+    "position": "FullStack",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-02-16"
+  },
+  {
+    "id": 283,
+    "company": "Moa Pay",
+    "position": "Mobile",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": 284,
+    "company": "Bluewave",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2026-12-28"
+  },
+  {
+    "id": 285,
+    "company": "Hangang Data",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "경력",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": 286,
+    "company": "Pinecone",
+    "position": "BackEnd",
+    "location": "원격",
+    "career": "무관",
+    "deadline": "2027-01-25"
+  },
+  {
+    "id": 287,
+    "company": "Haneul Soft",
+    "position": "BackEnd",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2027-02-10"
+  },
+  {
+    "id": 288,
+    "company": "Gilbeot",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-17"
+  },
+  {
+    "id": 289,
+    "company": "Pinecone",
+    "position": "FullStack",
+    "location": "부산",
+    "career": "무관",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": 290,
+    "company": "Pixel Farm",
+    "position": "Data",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2026-12-24"
+  },
+  {
+    "id": 291,
+    "company": "Pinecone",
+    "position": "Data",
+    "location": "서울",
+    "career": "무관",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": 292,
+    "company": "Hangang Data",
+    "position": "Mobile",
+    "location": "대전",
+    "career": "경력",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": 293,
+    "company": "Dalbit",
+    "position": "FullStack",
+    "location": "경기",
+    "career": "무관",
+    "deadline": "2026-12-19"
+  },
+  {
+    "id": 294,
+    "company": "Jaram",
+    "position": "Mobile",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-02-18"
+  },
+  {
+    "id": 295,
+    "company": "Teal Commerce",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": 296,
+    "company": "Orbit Games",
+    "position": "Data",
+    "location": "서울",
+    "career": "신입",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": 297,
+    "company": "Iris Mobility",
+    "position": "BackEnd",
+    "location": "경기",
+    "career": "경력",
+    "deadline": "2027-01-11"
+  },
+  {
+    "id": 298,
+    "company": "Sori Media",
+    "position": "FrontEnd",
+    "location": "서울",
+    "career": "경력",
+    "deadline": "2027-01-29"
+  },
+  {
+    "id": 299,
+    "company": "Pinecone",
+    "position": "BackEnd",
+    "location": "대전",
+    "career": "무관",
+    "deadline": "2027-01-03"
+  },
+  {
+    "id": 300,
+    "company": "Bada Logistics",
+    "position": "Data",
+    "location": "부산",
+    "career": "신입",
+    "deadline": "2027-01-24"
+  }
+]

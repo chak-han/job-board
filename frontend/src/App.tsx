@@ -1,26 +1,19 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./App.css";
 import JobList from "./components/JobList";
 import type { Job } from "./types";
 
 function App() {
-  const [jobs] = useState<Job[]>([
-    {
-      id: 1,
-      company: "Naver",
-      position: "FrontEnd",
-    },
-    {
-      id: 2,
-      company: "Toss",
-      position: "BackEnd",
-    },
-    {
-      id: 3,
-      company: "BaeMin",
-      position: "FullStack",
-    },
-  ]);
+  const [jobs, setJobs] = useState<Job[]>([]);
+
+  useEffect(() => {
+    async function loadJobs() {
+      const res = await fetch("/jobs.json");
+      const data: Job[] = await res.json();
+      setJobs(data);
+    }
+    loadJobs();
+  }, []);
 
   const [saveIds, setSaveIds] = useState<number[]>([]);
 
