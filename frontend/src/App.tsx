@@ -47,7 +47,15 @@ function App() {
   return (
     <>
       <h1>채용 공고</h1>
-      <JobList jobs={jobs} saveIds={saveIds} onToggleSave={handleToggleSave} />
+      {jobs.length === 0 ? (
+        <p>등록된 공고가 없습니다.</p>
+      ) : (
+        <JobList
+          jobs={jobs}
+          saveIds={saveIds}
+          onToggleSave={handleToggleSave}
+        />
+      )}
       <h2>보관함 ({savedJobs.length})</h2>
       {savedJobs.length === 0 ? (
         <p>저장된 공고가 없습니다.</p>
