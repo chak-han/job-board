@@ -5,12 +5,23 @@ import type { Job } from "./types";
 
 function App() {
   const [jobs, setJobs] = useState<Job[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     async function loadJobs() {
-      const res = await fetch("/jobs.json");
-      const data: Job[] = await res.json();
-      setJobs(data);
+      try {
+        const res = await fetch("/jobs.json");
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        const data: Job[] = await res.json();
+        setJobs(data);
+      } catch {
+        setError("공고를 불러오지 못했습니다.");
+      } finally {
+        setIsLoading(false);
+      }
     }
     loadJobs();
   }, []);
@@ -25,6 +36,13 @@ function App() {
     }
   }
   const savedJobs = jobs.filter((job) => saveIds.includes(job.id));
+
+  if (isLoading) {
+    return <p>공고를 불러오는 중...</p>;
+  }
+  if (error) {
+    return <p>{error}</p>;
+  }
 
   return (
     <>
