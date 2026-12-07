@@ -3,10 +3,11 @@ import "./App.css";
 import JobList from "./components/JobList";
 import type { Job } from "./types";
 
+type Status = "loading" | "error" | "success";
+
 function App() {
   const [jobs, setJobs] = useState<Job[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [status, setStatus] = useState<Status>("loading");
 
   useEffect(() => {
     async function loadJobs() {
@@ -17,10 +18,9 @@ function App() {
         }
         const data: Job[] = await res.json();
         setJobs(data);
+        setStatus("success");
       } catch {
-        setError("공고를 불러오지 못했습니다.");
-      } finally {
-        setIsLoading(false);
+        setStatus("error");
       }
     }
     loadJobs();
@@ -37,11 +37,11 @@ function App() {
   }
   const savedJobs = jobs.filter((job) => saveIds.includes(job.id));
 
-  if (isLoading) {
+  if (status === "loading") {
     return <p>공고를 불러오는 중...</p>;
   }
-  if (error) {
-    return <p>{error}</p>;
+  if (status === "error") {
+    return <p>공고를 불러오지 못했습니다.</p>;
   }
 
   return (
