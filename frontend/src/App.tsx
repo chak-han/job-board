@@ -4,6 +4,7 @@ import JobList from "./components/JobList";
 import type { Job } from "./types";
 
 type Status = "loading" | "error" | "success";
+type SortOrder = "asc" | "desc";
 
 function App() {
   const [jobs, setJobs] = useState<Job[]>([]);
@@ -30,6 +31,7 @@ function App() {
   const [position, setPosition] = useState("all");
   const [location, setLocation] = useState("all");
   const [career, setCareer] = useState("all");
+  const [sortOrder, setSortOrder] = useState<SortOrder>("asc");
 
   function handleToggleSave(id: number) {
     if (saveIds.includes(id)) {
@@ -40,12 +42,19 @@ function App() {
   }
 
   const savedJobs = jobs.filter((job) => saveIds.includes(job.id));
+
   const filteredJobs = jobs.filter(
     (job) =>
       (position === "all" || job.position === position) &&
       (location === "all" || job.location === location) &&
       (career === "all" || job.career === career),
   );
+
+  const sortedJobs = [...filteredJobs].sort((a, b) => {
+    const diff =
+      new Date(a.deadline).getTime() - new Date(b.deadline).getTime();
+    return sortOrder === "asc" ? diff : -diff;
+  });
 
   const emptyMessage =
     jobs.length === 0
@@ -84,11 +93,18 @@ function App() {
         <option value="경력">경력</option>
         <option value="무관">무관</option>
       </select>
+      <select
+        value={sortOrder}
+        onChange={(e) => setSortOrder(e.target.value as SortOrder)}
+      >
+        <option value="asc">마감 빠른 순</option>
+        <option value="desc">마감 늦은 순</option>
+      </select>
       {filteredJobs.length === 0 ? (
         <p>{emptyMessage}</p>
       ) : (
         <JobList
-          jobs={filteredJobs}
+          jobs={sortedJobs}
           saveIds={saveIds}
           onToggleSave={handleToggleSave}
         />
