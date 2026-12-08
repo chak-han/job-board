@@ -27,6 +27,9 @@ function App() {
   }, []);
 
   const [saveIds, setSaveIds] = useState<number[]>([]);
+  const [position, setPosition] = useState("all");
+  const [location, setLocation] = useState("all");
+  const [career, setCareer] = useState("all");
 
   function handleToggleSave(id: number) {
     if (saveIds.includes(id)) {
@@ -35,7 +38,19 @@ function App() {
       setSaveIds([...saveIds, id]);
     }
   }
+
   const savedJobs = jobs.filter((job) => saveIds.includes(job.id));
+  const filteredJobs = jobs.filter(
+    (job) =>
+      (position === "all" || job.position === position) &&
+      (location === "all" || job.location === location) &&
+      (career === "all" || job.career === career),
+  );
+
+  const emptyMessage =
+    jobs.length === 0
+      ? "등록된 공고가 없습니다."
+      : "조건에 맞는 공고가 없습니다.";
 
   if (status === "loading") {
     return <p>공고를 불러오는 중...</p>;
@@ -47,11 +62,33 @@ function App() {
   return (
     <>
       <h1>채용 공고</h1>
-      {jobs.length === 0 ? (
-        <p>등록된 공고가 없습니다.</p>
+      <select value={position} onChange={(e) => setPosition(e.target.value)}>
+        <option value="all">전체</option>
+        <option value="FrontEnd">FrontEnd</option>
+        <option value="BackEnd">BackEnd</option>
+        <option value="FullStack">FullStack</option>
+        <option value="Mobile">Mobile</option>
+        <option value="Data">Data</option>
+      </select>
+      <select value={location} onChange={(e) => setLocation(e.target.value)}>
+        <option value="all">전체</option>
+        <option value="서울">서울</option>
+        <option value="경기">경기</option>
+        <option value="부산">부산</option>
+        <option value="대전">대전</option>
+        <option value="원격">원격</option>
+      </select>
+      <select value={career} onChange={(e) => setCareer(e.target.value)}>
+        <option value="all">전체</option>
+        <option value="신입">신입</option>
+        <option value="경력">경력</option>
+        <option value="무관">무관</option>
+      </select>
+      {filteredJobs.length === 0 ? (
+        <p>{emptyMessage}</p>
       ) : (
         <JobList
-          jobs={jobs}
+          jobs={filteredJobs}
           saveIds={saveIds}
           onToggleSave={handleToggleSave}
         />
