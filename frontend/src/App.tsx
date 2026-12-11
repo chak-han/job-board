@@ -1,31 +1,25 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import "./App.css";
 import JobList from "./components/JobList";
+import { useQuery } from "@tanstack/react-query";
 import type { Job } from "./types";
 
-type Status = "loading" | "error" | "success";
 type SortOrder = "asc" | "desc";
 
-function App() {
-  const [jobs, setJobs] = useState<Job[]>([]);
-  const [status, setStatus] = useState<Status>("loading");
+async function fetchJobs(): Promise<Job[]> {
+  const res = await fetch("/jobs.json");
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status}`);
+  }
+  return res.json();
+}
 
-  useEffect(() => {
-    async function loadJobs() {
-      try {
-        const res = await fetch("/jobs.json");
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status}`);
-        }
-        const data: Job[] = await res.json();
-        setJobs(data);
-        setStatus("success");
-      } catch {
-        setStatus("error");
-      }
-    }
-    loadJobs();
-  }, []);
+function App() {
+  const { data, status } = useQuery({
+    queryKey: ["jobs"],
+    queryFn: fetchJobs,
+  });
+  const jobs = data ?? [];
 
   const [saveIds, setSaveIds] = useState<number[]>([]);
   const [position, setPosition] = useState("all");
@@ -61,7 +55,7 @@ function App() {
       ? "등록된 공고가 없습니다."
       : "조건에 맞는 공고가 없습니다.";
 
-  if (status === "loading") {
+  if (status === "pending") {
     return <p>공고를 불러오는 중...</p>;
   }
   if (status === "error") {
