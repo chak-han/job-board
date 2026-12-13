@@ -26,6 +26,7 @@ function App() {
   const [location, setLocation] = useState("all");
   const [career, setCareer] = useState("all");
   const [sortOrder, setSortOrder] = useState<SortOrder>("asc");
+  const [keyword, setKeyword] = useState("");
 
   function handleToggleSave(id: number) {
     if (saveIds.includes(id)) {
@@ -41,7 +42,8 @@ function App() {
     (job) =>
       (position === "all" || job.position === position) &&
       (location === "all" || job.location === location) &&
-      (career === "all" || job.career === career),
+      (career === "all" || job.career === career) &&
+      job.company.toLowerCase().includes(keyword.toLowerCase()),
   );
 
   const sortedJobs = [...filteredJobs].sort((a, b) => {
@@ -65,6 +67,11 @@ function App() {
   return (
     <>
       <h1>채용 공고</h1>
+      <input
+        value={keyword}
+        onChange={(e) => setKeyword(e.target.value)}
+        placeholder="회사 이름 검색"
+      />
       <select value={position} onChange={(e) => setPosition(e.target.value)}>
         <option value="all">전체</option>
         <option value="FrontEnd">FrontEnd</option>
