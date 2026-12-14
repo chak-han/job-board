@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./App.css";
 import JobList from "./components/JobList";
 import { useQuery } from "@tanstack/react-query";
@@ -21,7 +21,13 @@ function App() {
   });
   const jobs = data ?? [];
 
-  const [saveIds, setSaveIds] = useState<number[]>([]);
+  const [saveIds, setSaveIds] = useState<number[]>(() =>
+    JSON.parse(localStorage.getItem("saveIds") ?? "[]"),
+  );
+  useEffect(() => {
+    localStorage.setItem("saveIds", JSON.stringify(saveIds));
+  }, [saveIds]);
+
   const [position, setPosition] = useState("all");
   const [location, setLocation] = useState("all");
   const [career, setCareer] = useState("all");
